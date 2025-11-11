@@ -1,0 +1,146 @@
+{
+  "workflow": [
+    {
+      "type": "api",
+      "label": "API",
+      "icon": "ApiOutlined",
+      "config": {
+        "url": "",
+        "method": "GET",
+        "queryParams": [],
+        "headers": [],
+        "body": ""
+      }
+    },
+    {
+      "type": "condition",
+      "label": "Condition",
+      "icon": "BranchesOutlined",
+      "config": {
+        "branches": [
+          {
+            "type": "if",
+            "condition": ""
+          },
+          {
+            "type": "else",
+            "condition": null
+          }
+        ]
+      }
+    },
+    {
+      "type": "chat",
+      "label": "Chat",
+      "icon": "MessageOutlined",
+      "config": {
+        "description": "Chat trigger...",
+        "output": {
+          "input": "string",
+          "conversationId": "string",
+          "files": "files"
+        }
+      }
+    },
+    {
+      "type": "agent",
+      "label": "Agent",
+      "icon": "RobotOutlined",
+      "config": {
+        "systemPrompt": "",
+        "userPrompt": "",
+        "model": "gpt-4o",
+        "temperature": 1.0,
+        "tools": [],
+        "responseFormat": ""
+      }
+    },
+    {
+      "type": "email",
+      "label": "Email",
+      "icon": "MailOutlined",
+      "config": {
+        "operation": "Send Email",
+        "gmailAccount": "",
+        "to": "",
+        "subject": "",
+        "body": "",
+        "attachments": []
+      }
+    },
+    {
+      "type": "guardrails",
+      "label": "Guardrails",
+      "icon": "SafetyOutlined",
+      "config": {
+        "contentToValidate": "",
+        "validationType": "Valid JSON"
+      }
+    },
+    {
+      "type": "response",
+      "label": "Response",
+      "icon": "ArrowRightOutlined",
+      "config": {
+        "responseDataMode": "Builder",
+        "responseStructure": [
+          {
+            "name": "output",
+            "value": ""
+          }
+        ],
+        "statusCode": 200,
+        "responseHeaders": []
+      }
+    },
+    {
+      "type": "router",
+      "label": "Router",
+      "icon": "ForkOutlined",
+      "config": {
+        "prompt": "",
+        "model": "gpt-4o"
+      }
+    },
+    {
+      "type": "function",
+      "label": "Function",
+      "icon": "CodeOutlined",
+      "config": {
+        "remoteExecution": false,
+        "language": "JavaScript",
+        "code": ""
+      }
+    },
+    {
+      "type": "loop",
+      "label": "Loop",
+      "icon": "RetweetOutlined",
+      "config": {
+        "loopType": "For Each",
+        "items": "",
+        "condition": ""
+      }
+    },
+    {
+      "type": "parallel",
+      "label": "Parallel",
+      "icon": "SyncOutlined",
+      "config": {
+        "parallelType": "Parallel Each",
+        "iterations": 5,
+        "items": ""
+      }
+    },
+    {
+      "type": "mcp-tool",
+      "label": "MCP Tool",
+      "icon": "ToolOutlined",
+      "config": {
+        "mcpServer": "",
+        "tool": "",
+        "parameters": {}
+      }
+    }
+  ]
+}

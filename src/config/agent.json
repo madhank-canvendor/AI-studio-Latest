@@ -1,0 +1,178 @@
+{
+  "agent": [
+    {
+      "type": "Agent",
+      "label": "agent",
+      "icon": "Agent.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "API",
+      "label": "api",
+      "icon": "Agent.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Condition",
+      "label": "condition",
+      "icon": "Agent.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Function",
+      "label": "function",
+      "icon": "Agent.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Gaudrails",
+      "label": "gaudrails",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Knowledge",
+      "label": "knowledge",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Memory",
+      "label": "memory",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Response",
+      "label": "response",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Router",
+      "label": "router",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Variables",
+      "label": "variables",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Wait",
+      "label": "wait",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Workflow",
+      "label": "workflow",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Loop",
+      "label": "loop",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Parallel",
+      "label": "parallel",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Airtable",
+      "label": "airtable",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "ArXiv",
+      "label": "arxiv",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Browser Use",
+      "label": "browseruse",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Clay",
+      "label": "clay",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    {
+      "type": "Confluence",
+      "label": "confluence",
+      "icon": "api.png",
+      "properties": { "name": "", "description": "" }
+    },
+    { "type": "Discord", "label": "discord", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "ElevenLabs", "label": "elevenlabs", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Embeddings", "label": "embeddings", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Evaluator", "label": "evaluator", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Exa", "label": "exa", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "File", "label": "file", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Firecrawl", "label": "firecrawl", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "GitHub", "label": "github", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Gmail", "label": "gmail", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Google Calendar", "label": "googlecalendar", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Google Docs", "label": "googledocs", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Google Drive", "label": "googledrive", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Google Forms", "label": "googleforms", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Google Search", "label": "googlesearch", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Google Sheets", "label": "googlesheets", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Google Vault", "label": "googlevault", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Hugging Face", "label": "huggingface", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Hunter io", "label": "hunterio", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Image Generator", "label": "imagegenerator", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Jina", "label": "jina", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Jira", "label": "jira", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Linkup", "label": "linkup", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "MCP Tool", "label": "mcptool", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Memo", "label": "memo", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Microsoft Excel", "label": "microsoftexcel", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Microsoft Planner", "label": "microsoftplanner", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Microsoft Teams", "label": "microsoftteams", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Mistral Parser", "label": "mistralparser", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "MongoDB", "label": "mongodb", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "MySQL", "label": "mysql", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Notion", "label": "notion", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "OneDrive", "label": "onedrive", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Outlook", "label": "outlook", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Parallel AI", "label": "parallelai", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Perplexity", "label": "perplexity", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Pinecone", "label": "pinecone", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "PostgreDQL", "label": "postgredql", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Qdrant", "label": "qdrant", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Reddit", "label": "reddit", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Resend", "label": "resend", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "S3", "label": "s3", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Serper", "label": "serper", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "SharePoint", "label": "sharepoint", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Slack", "label": "slack", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Stagehand Agent", "label": "stagehandagent", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Stagehand Extract", "label": "stagehandextract", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Supabase", "label": "supabase", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Tavily", "label": "tavily", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Telegram", "label": "telegram", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Translate", "label": "translate", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Twilio SMS", "label": "twiliosms", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Typeform", "label": "typeform", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Vision", "label": "vision", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Wealthbox", "label": "wealthbox", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Webflow", "label": "webflow", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "WhatsApp", "label": "whatsapp", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Wikipedia", "label": "wikipedia", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "X", "label": "x", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "YouTube", "label": "youtube", "icon": "api.png", "properties": { "name": "", "description": "" } },
+    { "type": "Zep", "label": "zep", "icon": "api.png", "properties": { "name": "", "description": "" } }
+  ]
+}

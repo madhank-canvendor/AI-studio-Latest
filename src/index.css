@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+.app {
+  display: flex;
+  height: 100vh;
+}
+.palette {
+  width: 200px;
+  background: #f5f5f5;
+  padding: 10px;
+}
+.canvas {
+  flex: 1;
+  position: relative;
+}
+.node-box {
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  text-align: center;
+}
+.modal {
+  position: absolute;
+  top: 20%;
+  left: 40%;
+  background: white;
+  padding: 20px;
+  border: 1px solid #888;
+  z-index: 999;
+}
+/* Ensures long Select options show full name, not ... */
+.ant-select-item-option-content {
+  white-space: normal !important;
+  word-break: break-all !important;
+  text-overflow: initial !important;
+}
+

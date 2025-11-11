@@ -1,0 +1,176 @@
+{
+  "controls": [
+    {
+      "type": "Start Main",
+      "label": "Start Main Step",
+      "icon": "StartMain3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Stop Main",
+      "label": "Stop Main Step",
+      "icon": "EndMain3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Start Sub",
+      "label": "Start Sub Step",
+      "icon": "StartSub3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Stop Sub",
+      "label": "Stop Sub Step",
+      "icon": "EndSub3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Loop Start",
+      "label": "Loop Start",
+      "icon": "LoopStart3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Loop End",
+      "label": "Loop End",
+      "icon": "LoopEnd3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },{
+      "type": "Split Down",
+      "label": "Split Down Step",
+      "icon": "SplitDown3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Split Right",
+      "label": "Split Right Step",
+      "icon": "SplitRight3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Merge Down",
+      "label": "Merge Step",
+      "icon": "MergeDown3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Merge Right",
+      "label": "Merge Step",
+      "icon": "MergeRight33D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    
+    
+    {
+      "type": "Milestone",
+      "label": "Milestone Step",
+      "icon": "Milestone.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Public Queue",
+      "label": "Public Queue Step",
+      "icon": "PublicQueue3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Private Queue",
+      "label": "Private Queue Step",
+      "icon": "PrivateQueue3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "System Step",
+      "label": "System Step",
+      "icon": "SystemStep3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "User Step",
+      "label": "User Step",
+      "icon": "UserStep13D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Timer Start Step",
+      "label": "Timer Start Step",
+      "icon": "TimerStart3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Timer End Step",
+      "label": "Timer End Step",
+      "icon": "TimerEnd3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Delay Step",
+      "label": "Delay Step",
+      "icon": "DelayStep3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    },
+    {
+      "type": "Decision Step",
+      "label": "Decision Step",
+      "icon": "DecisionStep3D.png",
+      "properties": {
+        "name": "",
+        "description": ""
+      }
+    }
+  ]
+}

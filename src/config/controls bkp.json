@@ -1,0 +1,41 @@
+{
+    "controls": [
+      {
+        "type": "step1",
+        "label": "Step 1",
+        "icon": "🔵",
+        "properties": {
+          "name": "",
+          "description": ""
+        }
+      },
+      {
+        "type": "step2",
+        "label": "Step 2",
+        "icon": "🟢",
+        "properties": {
+          "name": "",
+          "description": ""
+        }
+      },
+      {
+        "type": "inbox",
+        "label": "Inbox",
+        "icon": "📥",
+        "properties": {
+          "assignee": "",
+          "priority": "normal"
+        }
+      },
+      {
+        "type": "inbox",
+        "label": "Inbox",
+        "icon": "📥",
+        "properties": {
+          "assignee": "",
+          "priority": "normal"
+        }
+      }
+    ]
+  }
+  
